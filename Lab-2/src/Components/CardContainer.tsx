@@ -8,9 +8,7 @@ interface CardContainerProps{
 export default function CardContainer({listings}: CardContainerProps){
     return (
     <div className = "CardContainer">
-       {listings.map((list) => (
-        <Card key={list.id} {...list} />
-       ))}
+       {listings.map((list) => (<Card key={list.id} {...list} />))}
        <Card
             id = {7}
             pic = "src\assets\images\DMhotel.jpg"
